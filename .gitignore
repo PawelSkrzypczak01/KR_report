@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+
+# IDE / Editor specific
+.idea/
+*.swp
+*.swo
+nbproject/
+.project
+.pydevproject
+.vscode/
